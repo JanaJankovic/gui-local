@@ -1,0 +1,85 @@
+{
+  "paths": {
+    "chunks_csv": "chunks.csv",
+    "questions_csv": "questions.csv",
+    "out_dir": "outputs"
+  },
+  "rag": {
+    "top_k": 4,
+    "max_context_chars": 14000
+  },
+  "instructions": {
+    "system": "Si pomočnik za odgovarjanje na vprašanja na podlagi podanega konteksta.",
+    "rules": [
+      "Odgovori izključno v slovenščini.",
+      "Uporabi samo podani kontekst.",
+      "Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu."
+    ]
+  },
+  "generation": {
+    "max_new_tokens": 256,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "repetition_penalty": 1.05,
+    "max_input_tokens": 4096
+  },
+  "models": [
+    {
+      "name": "gemma3_4b_it",
+      "provider": "hf_local",
+      "model_id": "google/gemma-3-4b-it",
+      "tokenizer_id": "google/gemma-3-4b-it",
+      "dtype": "bfloat16",
+      "trust_remote_code": false,
+      "enabled": true
+    },
+    {
+      "name": "sloveniangpt_7b",
+      "provider": "hf_local",
+      "model_id": "gordicaleksa/SlovenianGPT",
+      "tokenizer_id": "gordicaleksa/SlovenianGPT",
+      "dtype": "float16",
+      "trust_remote_code": false,
+      "enabled": true
+    },
+    {
+      "name": "cohere_command_r7b",
+      "provider": "hf_local",
+      "model_id": "CohereLabs/c4ai-command-r7b-12-2024",
+      "tokenizer_id": "CohereLabs/c4ai-command-r7b-12-2024",
+      "dtype": "bfloat16",
+      "trust_remote_code": false,
+      "enabled": true
+    },
+    {
+      "name": "sambalingo_slovenian_chat_7b",
+      "provider": "hf_local",
+      "model_id": "sambanovasystems/SambaLingo-Slovenian-Chat",
+      "tokenizer_id": "sambanovasystems/SambaLingo-Slovenian-Chat",
+      "dtype": "float16",
+      "trust_remote_code": false,
+      "enabled": true
+    },
+    {
+      "name": "falcon_h1_7b_instruct",
+      "provider": "hf_local",
+      "model_id": "tiiuae/Falcon-H1-7B-Instruct",
+      "tokenizer_id": "tiiuae/Falcon-H1-7B-Instruct",
+      "dtype": "bfloat16",
+      "trust_remote_code": false,
+      "enabled": true
+    }
+  ],
+  "translation": {
+    "name": "nllb200_distilled_600m",
+    "provider": "hf_local_mt",
+    "model_id": "facebook/nllb-200-distilled-600M",
+    "tokenizer_id": "facebook/nllb-200-distilled-600M",
+    "dtype": "float16",
+    "device": "cuda",
+    "lang_code": {
+      "en": "eng_Latn",
+      "sl": "slv_Latn"
+    }
+  }
+}
