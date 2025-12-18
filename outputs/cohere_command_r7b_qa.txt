@@ -1,0 +1,323 @@
+O čem govori ta dokument?
+Ta dokument je obseg dokumentov, ki se bane o izobraževalni politiki, kurikularnih teorijah in praktiki v Sloveniji. Dokument je podелен v treh glavnih delov:
+
+1. **Kurikulum, ucni nacrt in kurikularne teorije**: Dokument razglasi definicijo in razlike med pojmi kurikulum, ucni nacrt in kurikularne teorije. Omogoča razumevanje kurikularne politiki in njenega vpliva na izobraževalno proces.
+
+2. **Priljubljene kurikularne dokumenti**: Dokument prikazuje priljubljene kurikularne dokumenti, kot so Zakon o osnovni šoli (ZOsn-I) in Zakon o organizaciji in financiranju vzgoje in izobraževanja (ZOFVI).
+
+3. **Didakticna priporocila v prenovljenih kurikularnih dokumentih**: Dokument prikazuje didakticne priporocile v prenovljenih kurikularnih dokumentih, kot so skupne cilje in n
+
+Kaj je glavna značilnost generativne umetne inteligence?
+Glavna značilnost generativne umetne inteligence je njen potencial za zmanjševanje digitalnega razkoraka in povecevanje inkluzivity v digitalnem prostoru. Generativna umetna inteligenca omogoča personalizirano podporo pri dostopu do znanja, vendar se to v praksi ne uresniča. Posamezniki, ki so slabše pismeneni in imajo manj znanja o informacijni tehnologiji, lahko uporabljajo generativne umetne inteligenci, vendar se zelo pogosto ne uporabljajo ali uporabljajo brez ustrezne pismenosti.
+
+Generativna umetna inteligenca se razširi hitro med uporabniki, vendar se vprašanje o njenem vplivu na digitalni razkorak je še v razvoju. Veliki jezikovni modeli, ki predstavljajo generativne umetne inteligenci, uporabljajo tokene, da generirajo odgovore. Ti postopki se vpeti v šir
+
+Kaj omogočajo napredne umetne inteligence?
+Napredne umetne inteligence omogočajo različne stvari, vendar glavno se bodo posvečili tem, kako bi lahko pomagale osebi, ki se srecujo z ovirami. 
+
+Prvo, omogočajo personalizirano podporo pri dostopu do znanja. To pomeni, da lahko pomagajo osebi, ki se srecujo z ovirami, s tem, da jim omogočajo hitrejše branje in razumevanje vsebine. 
+
+Drugo, lahko pomagajo pri sprotnem prevajanju besedila, kar bi lahko koristilo predvsem ucencem, ki ne obvladajo jezika ucnega okolja. 
+
+Tretje, lahko pomagajo osebi pri boljšem razumevanju lastnih misli, doživljanj in potreb. 
+
+Četrtje, lahko pomagajo osebi pri razumevanju socialnega okolja in odnosov, s spodbujanjem jasnejšega izražanja ter razumevanja
+
+Kakšne so negativne posledice pri uporabi generativne umetne inteligence pri visokošolskem izobraževanju?
+Generativna umetna inteligenca v visokošolskem izobraževanju lahko prinaša neposredne in indirekte negativne posledice. Prislo je do nekoliko pristopov, ki so bilo videni kot negativne lastnosti generativne umetne inteligence:
+
+1. **Zmanjševanje posebnosti ucitelja**: Neposredno je videno, da generativna umetna inteligenca lahko zmanjša posebnost ucitelja. Avtorji, kot so Breznau in Nguyen (2025), argumentirajo, da lahko orodja generativne umetne inteligence zmanjšajo potrebo za ucitelje, kar lahko vplivi na posebnost in interakcijo med uciteljem in študentom. To lahko vplivi na kakovost izobraževanja, ker je posebnost ucitelja kljucno za individualizirano in ustrezno ucenje.
+
+2. **Zmanjševanje kreativnosti in kriticne misli**: Neposredno
+
+Zakaj Kivinen idr., 2025 govorijo o prepovedi umetne inteligence v izobraževanju?
+Kivinen idr. (2025) se obnašajo o prepovedi umetne inteligence v izobraževanju zaradi obaveznosti varovati pred potencialnimi negativen posledicami in eticnimi dilemi, ki se pojavijo pri uporabi te tehnoologije. Glavni razlog prepovedi je obavezen varovek pred dehumanizacijo ucnega procesa, težavami s pristnostjo in razumevanje lastnih odlocitev, in obaveznost preprečiti manipulacijo in prepreciti sistemsko pristrankostjo. Ti glasovi zagovarjajo, da bi uvajanje umetne inteligence brez trdnih eticnih varovalk, jasnih zakonskih okvirov in temeljito premišljenih pedagoških strategij lahko prineslo vec škode kot koristi.
+
+S tem se zgodi, da se prepovedi umetne inteligence v izobraževanju obnašajo kot obavezen varovek pred potencialnimi negativen posledicami, ki se po
+
+Kaj so glavni etični izzivi pri upeljavi umetne inteligence v izobraževanju?
+Glavni etični izzivi pri upeljavi umetne inteligence v izobraževanju so:
+
+1. **Vpliv na družbo**: Umetna inteligenča lahko vpliva na družbo v različnih smere. Odločitve, ki jih umetna inteligenča pripomaga pri izobraževanju, morajo biti etično odločene, da se prepreči nječno vplivovanje na družbeno porabo in razvoj.
+
+2. **Etika in odzivnost**: Umetna inteligenča je lahko uporabljena za oblikovanje personaliziranih ucnih dobi, vendar je treba paziti, da se ne oblikujejo uporabniški poti, ki so prekomerno odvisne od umetne inteligence. To lahko vpliva na odzivnost in samostojnost ucence.
+
+3. **Zmanjševanje neenakosti**: Umetna inteligenča lahko pomaga pri zmanjševanju neenakosti v izobra
+
+Kaj je algoritemska pristranskost?
+Algoritemska pristranskost je problem, ki se pojavi, ko se algoritmi uporabljajo za odločitve, ki vplivata na ljudi. To se zgodi, ko se algoritmi naslovijo s podatenimi, ki so pristranski, t.j. predvideno predloženih ali predvidenih odločitv. To lahko vodi do neravnopravnega pristupa informacijam, posebno za skupnosti, ki so večkratno postopajali ali so v neki smislu "nepričakovani" (npr. skupnosti s nižjimi dohodki, skupnosti s manjšimi priložnostmi).
+
+Na primer, ce se algoritm uporablja za ocenjevanje uchovajnosti studentov, lahko pristranski podatki (npr. sociokulturelnata pripadnost, pristojnost) vplivata na ocene, kar lahko vodi do neravnopravnega pristupa izobraževanju. Tako lahko algoritmi, ki so pristr
+
+Kakšna je glavna vloga generativne umetne inteligence pri personaliziranem izobraževanju?
+Glavna vloga generativne umetne inteligence pri personaliziranem izobraževanju je omogočiti personalizirano podporo pri dostopu do znanja. To pomeni, da generativna umetna inteligenca lahko pomaga individualizirati ucno okolje in prilagoditi ga potrebam in motnjami posameznika.
+
+Generativna umetna inteligenca lahko pomaga pri prevajanju kompleksnih informacij v bolj preprosto in uporabniku prijazno obliko, kar je posebno koristno za osebe, ki se srecujo z ovirami ali imajo razlicne oblike oviranosti. Naprimer, lahko pomaga pri sprotnem prevajanju besedila, kar bi lahko koristilo predvsem ucencem, ki ne obvladajo jezika ucnega okolja.
+
+Sproti prevajanju, pojasnjivanju ali poenostavljanju informacij lahko generativna umetna inteligenca pomaga pri boljšem razumevanju lastnih
+
+Ali lahko odstranimo človeka iz izobraževanja kot učitelja? Ali je moderator odveč?
+Ni podatkov v podanem kontekstu.
+
+Umetna inteligenca je znanstveno področje, ki se razvija hitro in je vplivna na razlicne oblike izobraževanja. V tem kontekstu je vprašanje o izbriševanju človeka iz izobraževanja kot učitelja ali moderatora zelo komplektno in zahteva razumevanje razlicnih aspektov umetne inteligence in njenega vpliva na izobraževalno proces.
+
+Umetna inteligenca je lahko pomagala pri izobraževanju v razlicnih oblikah, kot so:
+
+1. **Pomoc pri ocenjevanju**: UI sistemi lahko pomagajo pri ocenjevanju delov ucencev, predlagajo predlogi za popravke in omogocajo individualizirano pristojnost.
+2. **Podpora pri usmerjanju**: Modeli lahko pomagajo ucencev usmerjati svojo aktivnost, predlagajo resnice za problemi in omogocajo personalizirano pr
+
+Skratka mi razloži kaj je najbolj pomembno v poglavju "Inovativni pedagoški pristopi s pomočjo UI"
+Skratka mi razloži kaj je najbolj pomembno v poglavju "Inovativni pedagoški pristopi s pomočjo UI".
+
+Odgovor:
+
+V poglavju "Inovativni pedagoški pristopi s pomočjo UI" je najbolj pomembno razložit, kako umetna inteligenca (UI) lahko prispeva k inovativnim pedagoškim pristopom v izobraževanju. To je ključno, ker se v tem poglavju razprasejo predlogi, kako lahko UI uporabljamo v pedagoških kontekstih, da izboljšamo ucenje in poucevanje.
+
+Umetna inteligenca prinaša v izobraževanje novi pristopi, kot so igrifikacija ucenja, projektno ucenje, integracija virtualne resnicnosti (VR) in obogatene resnicnosti (AR), ter personalizacija ucenja. Ti pristopi lahko dodajemo k tradicionalnim ucnim metodam,
+
+Razloži razliko med »načrtovanimi« (adoption) in »spontanimi« (arrival) tehnologijami ter razloži zakaj spontane tehnologije prihajajo z velikimi izzivi?
+Spontane tehnologije so tehološke inovacije, ki vstopajo v izobraževalna okolja hitro, pogosto brez obicajnih postopkov, kot so vrednotenje, ocena tveganj ali usposabljanje uciteljev in drugih strokovnjakov. To je v nasprotju z nacrtovanimi tehnologijami, pri katerih takšni procesi potekajo bolj sistematicno. Spontane tehnologije predstavljajo tehološke inovacije, ki se hitro razširjujejo in se oblikujeta v izobraževalni prostori, vendar se običajno ne vrednotenijo in ne usposabljujejo ustrezno.
+
+Kljub temu, da spontane tehnologije prinašajo hitro in novi pristop do izobraževalne praxe, prinašajo tudi velike izzive. Prvi je iziziva prilagodba, ker se ucitelji in ucenci težko hitro prilagajajo novim tehnologijam. Druga
+
+V poglavju o pogledih na uvajanje UI opiši tri perspektive z njihovimi osnovnimi idejami in argumenti, navedi pri vsaki glavno tveganje ali slabost, ter utemelji, katera perspektiva je v besedilu jasno preferirana in zakaj.
+Ni podatkov v podanem kontekstu.
+
+V tem poglavju se bomo razglavili o tri različnih perspektivah, ki se razlikujejo po njihovi pristopi in argumenti pri uvajanju umetne inteligence (UI) v izobraževanje. Ti tri perspektive omogočajo razlikovano razumevanje vpliva UI na izobraževalno praksno, eticne in pravne dimenzije.
+
+**Perspektiva 1: Umetna inteligenca kot nadgradnja**
+
+Taka perspektiva se zamerja na UI kot orodje, ki omogoča nadgradnjo tradicionalnih pedagoških pristopov. Avtorji v tem kontekstu argumentirajo, da UI lahko podpira in prilagaja ucne pristope, omogoča personalizacijo in prilagajanje ucnega snovi. Ta pristop se zamerja na to, kako UI lahko pomaga ucitelji v njihovih pedagoških delovih, kot je pr
+
+Opiši, kako meta-analize ocenjujejo vpliv Gen-UI na učni uspeh in motivacijo, naštej vsaj tri negativne posledice uporabe ChatGPT v študiju, ter pojasni, kako se ti pozitivni in negativni učinki povezujejo z zahtevo po pedagoško premišljeni integraciji.
+# Meta-analiza in negativen učinek ChatGPT
+
+Meta-analiza, ki je proizvedla Liu in druge (2025), je sharnila 49 študij, ki so posvetili vpliv generativne umetne inteligence (Gen-UI) na učne dosežke in motivacijo. Ta meta-analiza je pokazala, da je Gen-UI doseglo visoke pozitivne učinke na učne dosežke (povprečni vpliv 0,857) in na učno motivacijo (0,803). Vpliv je bil posebno silen v visokošolskem izobraževanju, medtem ko se besedilne interakcije izkažejo za ucinkovitejše od multimedijskih pristopov.
+
+Tudi Wang in Fan (2025) so sharnili meta-analizo, ki je pokazala, da je Gen-UI posebno ucinkovito v razvoju višjih kognitivnih procesov, zaznavanju učnja in ustvarjalni sam
+
+Pojasni koncept »kognitivnega dolga« (cognitive debt), opiši, kako je bila v raziskavi merjena možganska aktivnost in kognitivna angažiranost pri uporabi ChatGPT, ter razloži, kakšne dolgoročne učinke na spomin in kritično mišljenje ima prehod iz pisanja z UI na pisanje brez UI in kako se to vklaplja v širši argument besedila.
+# Kognitivni dolg ali davek: Vpliv generativne umetne inteligence na kognitivno angažiranost in spomin
+
+Koncept "kognitivnega dolga" (cognitive debt) se opira na idejo, da uporaba tehnoških orodij, kot je generativna umetna inteligenca (Gen-UI), lahko pri naslednjem uporabniku prinaša negativen vpliv na kognitivno spretnost in sposobnost kriticnega mišljenja. Tega koncepte je raziskovalci opazili v kontekstu prehodov iz pisanja s pomočjo UI na pisanje brez nje, kar je vplivalo na kognitivno angažiranost in spomin.
+
+## Merjenje možganske aktivnosti in kognitivne angažiranosti
+
+Raziskovalci so uporabili razlicne metodike, da merijo možgansko aktivnost in kognitivno angažiranost pri uporabi ChatGPT. Jedno od pristotnih metodov je bilo merjenje
+
+Opiši, katere vrste podatkov o učencu UI uporablja za personalizacijo učenja, navedi konkretne primere orodij in kako izvajajo prilagajanje, ter naštej vsaj tri etične ali pedagoškega tveganja takšne personalizacije.
+Ni podatkov v podanem kontekstu.
+
+**Primeri orodij za personalizacijo učenja:**
+
+1. **Google Classroom:** Uporablja se za organizacijo in delo s nalogami. Može prilagajati naložbe glede na zmožnosti in potrebe učencev.
+
+2. **Microsoft Teams:** Omogoča interaktivne seje in omogoča prilagajanje nalog glede na potrebe učencev.
+
+3. **Duolingo:** Uporablja se za učenje jezika. Prilagaja se potrebam in zmožnostem učencev.
+
+**Prikazi etične ali pedagoškega tveganja:**
+
+1. **Privatnost in varstvo podatkov:** Kako se varujejo osebni podatki učencev, ko se uporablja UI za personalizacijo?
+
+2. **Spoštovanje avtorskih pravic:** Ali se vsebine generirane UI spremenjajo ali se uporabljajo v skladu s avtorskimi pravic
+
+Razloži, kako UI podpira igrifikacijo učenja in katere učinke na razumevanje kompleksnih konceptov navaja literatura, povzemi vlogo Gen-UI v projektnem učenju z opisanimi primeri iz besedila, ter pojasni, kako kombinacija UI z VR/AR spreminja naravo učnega okolja in zahteve do učitelja.
+Uvod:
+
+Učenje je proces, ki se konstantno spremeni in se prilagaja novim tehnoLOGIJSkim pristopom. Generativna umetna inteligenca (Gen-UI) predstavlja radikalno tehnološko spremembo v izobraževanju, ki lahko preoblikuje ucne okolje in zahteve do učitelja. Vprašanje ni vec, ali naj jo sploh vkljucimo v izobraževalni sistem, temvec kako jo koristno uporabiti za ucence in ucitelje. Razumevanje razlike med poukom, ki je zgolj podprt z digitalno tehnologijo, in sistematicnim razvojem digitalnih kompetenc je zato kljucnega pomena.
+
+**Učenje o UI:**
+
+Učenje o UI se osredotoča na razumevanje delovanja in principov umetne inteligence. To lahko omogoča ucencev razumeti, kako delujejo orodja, algoritmi in sistema, ter jih pripravi na kriticno vrednotenje
+
+Razloži razliko med deskriptivno, prediktivno in preskriptivno učno analitiko, opiši vlogo nadzornih plošč (dashboardov) za učitelja in učence.
+Deskriptivno učno analitiko je tip analitike, ki se uporablja za popisno popisovanje stanja ali trendov v ucni proces. To analitiko se zelo uporablja za shranjevanje podatkov, izvajanje statistik in generiranje grafov, ki pomagajo razumeti stanje ucenja.
+
+Prediktivno učno analitiko je tip analitike, ki se uporablja za predvidovanje budnjih stanja ali trendov v ucni proces. To analitiko se uporablja za predvidovanje budnjih ucnih uspešnosti, motivacije in drugih parametrov.
+
+Preskriptivno učno analitiko je tip analitike, ki se uporablja za predlaganje optimalnih strategij za ucenje. To analitiko se uporablja za predlaganje optimalnih strategij za ucenje, kot so personalizirano ucenje, avtomatizirana povratna informacija in drugje.
+
+Nadzorni plošče (dashboard)
+
+Pojasni razliko med »poukom, podprtim z digitalno tehnologijo«, in sistematičnim razvojem digitalnih kompetenc, razloži, kako DigComp 2.2 in OECD-jev okvir UI-pismenosti umeščata Gen-UI v širši sklop digitalnih kompetenc, ter opiši tri ravni »učenja o, z in za UI« z primerom za vsako raven.
+# Razlika med poukom, podprtim z digitalno tehnologijo, in sistematičnim razvojem digitalnih kompetenc
+
+Med poukom, podprtim z digitalno tehnologijo, in sistematičnim razvojem digitalnih kompetenc je kljucna razlika v cilju, ciljih in pristopih. 
+
+**Poukn, podprti z digitalno tehnologijo:**
+
+* **Cilj:** Osredotocenje na doseganje predmetnih ciljev s pomočjo tehnologije. 
+* **Cilji:** Izboljšanje motvacije, dostopnosti, sodelovanja, casovne prilagodljivosti in preglednosti ucnega procesa.
+* **Pristop:** Uporaba digitalnih orodij kot podpornih sistemov za izvajanje ucnega procesa.
+
+**Sistematični razvoj digitalnih kompetenc:**
+
+* **Cilj:** Razvoj spretnosti, znanja in stališc, potrebnih za samostojno, odgovorno, varno in ucinkovito
+
+Predstavi glavne komponente modela TPACK in njihove prekrivne kombinacije, razloži, kako se TPACK konkretno uporabi pri načrtovanju pouka z Gen-UI (na primeru določene predmetne vsebine).
+# TPACK in Gen-UI: Razmišljanje o Pedagoških Strategijah
+
+TPACK (Technological Pedagogical Content Knowledge) je model, ki razlikuje treh ključnih komponent, ki so potrebne za uspešno vključitev tehnologije v poucevanje in ucenje:
+
+1. **Vsebinskno znanje (Content Knowledge)**: To je znanje o predmetnih vsebinah, tematikih in konceptih, ki se poučujejo. Vsebinskno znanje je kljucen za razumevanje in uporabo tehnologije v poucevanju.
+
+2. **Pedagoški znanje (Pedagogical Knowledge)**: To je znanje o pedagoških pristopih, metodah in strategijah, ki se uporabljajo za poucevanje in ucenje. Pedagoški znanje omogoča ucitelju razumevanje kako uporabiti tehnologijo za podprlo poucevanje in ucenje.
+
+3. **Tehnolo
+
+Naštej glavne kategorije orodij Gen-UI in za vsako navedi primere odprtokodnih orodij, opiši, kateri tehnični parametri generatorjev besedila so pomembni.
+Glavne kategorije orodij Gen-UI:
+
+1. Generatorji besedila (angl. Text Generators):
+ * Primeri: GPT-2, Hugging Face Transformers, Cohere Command
+ * Pomembni tehnični parametri: Velikost modela (število parametrov), kontekstno okno (dolžina besedila, ki ga model upošteva pri generiranju nadaljnje vsebine), ucna množica podatkov (kakovost in obseg podatkov, na katerih je bil model ucen).
+
+2. Generatorji slik (angl. Image Generators):
+ * Primeri: Stable Diffusion, Midjourney, DALL-E
+ * Pomembni tehnični parametri: Locljivost slike (npr. HD, Full HD, 4K), število slicic na sekundo (FPS), možnost prilagajanja in urejanja.
+
+3. Generatorji videoposnetkov (angl. Video Generators):
+ * Primeri: Stable Video Diffusion, DeepMind's WaveNet, Runway ML
+ * Pomembni tehnični parametri: Locljivost videa
+
+Jaz sem učitelj v 7. razredu in nimam časa prebrati celega dokumenta, ampak moram na naslednjem predmetnem aktivu kolegom razložiti, zakaj Gen-UI ni samo “orodje za goljufanje”, ampak ima tudi pozitivne učinke na učenje. Mi lahko na podlagi dokumenta enostavno razložiš, kateri so glavni pozitivni učinki in katera so največja tveganja, ki jih moram nujno omeniti?
+Odgovor:
+
+V tem dokumentu se obravnava uporaba generativne umetne inteligence (Gen-UI) v izobraževanju, s posebnim odločitevom na področju didakticnih priporocil. Gen-UI se predlaga kot pomagalo pri razvoju didakticnih priporocil, kot kljucni element v razvoju pedagoških pristopov.
+
+Glavni pozitivni učinke Gen-UI v izobraževanju so:
+
+1. **Personalizacija ucenja**: Gen-UI lahko omogoča personalizirano ucenje, prilagajajoce se posameznim potrebam in znanjem ucencev. To omogoča individualizacijo in diferenciacijo v ucnem procesu.
+
+2. **Podpora razvoja kompetenc**: Gen-UI lahko pomaga pri razvoju kljucnih kompetenc, kot so kriticno mišljenje, problemsko mišljenje, digitalna pismenost in spretnosti v uporabi digitalne opreme
+
+Sem ravnateljica osnovne šole in učiteljski zbor me sprašuje, ali naj ChatGPT in podobna orodja v razredu raje prepovemo ali spodbujamo. V dokumentu vidim, da se omenja “zamenjava, prepoved in nadgradnja”. Mi lahko povzameš, kaj te tri strategije pomenijo ter katera je najboljša?
+V dokumentu se obravnavajo tri strategije uporabe umetne inteligence (UI) v izobraževanju: zamenjava, prepoved in nadgradnja.
+
+1. **Zamenjava**: To pomeni, da se UI uporabi kot zamenjava ucitelja. V dokumentu se pravi, da je vloga ucitelja kljucna pri usmerjanju in nadzoru uporabe UI, tako v razredu kot v domacem okolju. Vkljucevanje UI mora biti razvojno ustrezno in podprto s pedagoškim premislekom, od popolnega nadzora v nižjih razredih do oblikovanja pravil akademske integritete v srednjem in visokem šolstvu.
+
+2. **Prepoved**: Prepoved pomeni, da se UI prepoveda v razredu. V dokumentu se pravi, da je potrebno komunikacijo s starši, osvešcanje o varni rabi ter skupnem oblikovanju pravil in priporocil. Smiselno je pripraviti tudi kratka
+
+Sem učitelj informatike v 9. razredu in pripravljam novi izbirni predmet, kjer bi učence učil o UI. Nimam časa za podrobno branje, rabim pa jasen povzetek, kaj v dokumentu pomeni “učenje o UI, z UI in za UI” in kakšen konkreten primer dejavnosti bi lahko uporabil pri 9. razredu.
+V dokumentu se navaja, da je "učenje o UI", "učenje z UI" in "učenje za UI" tri različni podsklopi, ki predstavljajo različne stope in koncepte v razvoju umetne inteligence (UI).
+
+1. **Učenje o UI**: To je proces, katerega cilj je omogočiti ucenci in ucitelji razumeti, kako deluje umetna inteligenca. Vključuje vsebine, kot so osnovni pojmi, kot so nevronske mreže in strojno ucenje, razumevanje vpliva Gen-UI na družbo, znanje, medije in komunikacijo, in razvoj osnovne podatkovne in UI pismenosti.
+
+2. **Učenje z UI**: To je uporaba UI kot pedagoškega orodja. Vključuje uporabo UI za personalizirano ucenje, avtomatizirano povratno informacijo, pripravo gradiv, analitiku ucenja, in organizacijo.
+
+3.
+
+Sem psihologinja na šoli in me skrbi, da bo uporaba Gen-UI še povečala razlike med učenci iz bolj in manj spodbudnih okolij. Mi lahko na podlagi dokumenta razložiš, kako Gen-UI lahko vpliva na razliko med učenci, kako jo lahko povečuje, in kaj bi šola konkretno morala paziti, da razlike ne poglabljamo?
+# Vpliv generativne umetne inteligence (Gen-UI) na razliko med učenci
+
+Vprašanje o vplivu Gen-UI na razliko med učenci je kljubno temo, ki je posebej relevantno v kontekstu digitalnega izobraževanja. Gen-UI lahko vpliva na razliko med učenci v različnih načinov, in šola bi morala paziti, da razlike ne poglabljajo.
+
+## Razliko med učenci
+
+Gen-UI lahko vpliva na razliko med učenci v naslednjih načinov:
+
+1. **Digitalna pismenost**: Gen-UI lahko omogoča učencev, ki so bolj digitalno pismenih, da se bolje uporabljajo z orodji in resursmi, ki jih ponuja. To lahko povzroči boljše izvedbe in razliko med učenci.
+2. **Komunikacijske spretnosti**: Gen-UI lahko omogoča učencev, ki so bolj komunikativni
+
+Jaz sem učitelj matematike in bi rad pri domačih nalogah uporabil Gen-UI kot “osebnega tutorja” za učence. Ravnatelj me sprašuje, kako bo to vplivalo na njihovo samostojnost in razvoj. Mi lahko na podlagi dokumenta enostavno razložiš, kaj raziskave o tem pravijo?
+V kontekstu dokumenta, ki se bavi vplivom generativne umetne inteligence (Gen-UI) v izobraževanju, je vaše vprašanje relevantno. Dokument obravnava vpliv Gen-UI na samostojnost in razvoj ucencev, in v tem kontekstu lahko razložimo, kaj raziskave o tem pravijo.
+
+Dokument vsebuje informacije, ki vam bodo pomagale razložit vpliv Gen-UI na samostojnost in razvoj ucencev. Vsebuje se, da je Gen-UI orodje, ki lahko pomaga ucencev razlikovati med verodostojnimi in napacnimi vsebinami, razlikovati med verodostojnimi in napacnimi vsebinami, razlikovati med verodostojnimi in napacnimi vsebinami, razlikovati med verodostojnimi in napacnimi vsebinami, razlikovati med verodostojnimi in napacnimi vsebinami
+
+Sem koordinator za digitalizacijo in moram učiteljskemu zboru na kratko razložiti, kaj je po tem dokumentu razlika med “uporabo tehnologije pri pouku” in dejanskim razvijanjem digitalnih kompetenc. Mi lahko opišeš, kako je ta razlika tam opredeljena?
+Ni podatkov v podanem kontekstu.
+
+Dokument je razlikoval uporabo digitalne tehnologije in razvoj digitalnih kompetenc. Uporaba digitalne tehnologije se opira na uporabo orodij za podporo izvajanju ucnega procesa, dokler razvoj digitalnih kompetenc se opira na razumevanje delovanja tehnologije, zmožnost iskanja in vrednotenja virov, ustvarjanje digitalnih vsebin, samozavestno, ucinkovito in odgovorno uporabo digitalne tehnologije za komunikacijo, zajema podrocje varnosti in razvijanje pozitivnega odnosa do digitalnega sveta.
+
+Kljucna razlika med uporabo digitalne tehnologije in razvojem digitalnih kompetenc je v njihovem namenu in kontekstu. Uporaba digitalne tehnologije se opira na podprto doseganje predmetnospecificnih ucnih ciljev, dokler razvoj digitalnih kompetenc se opira na razumevanje delovanja tehnologije, zmož
+
+Jaz sem učitelj zgodovine in pripravljam projektno delo, kjer bi učenci uporabljali generativna orodja za raziskovanje. Na podlagi dokumenta mi pojasni, kako se takšna raba UI umešča med sodobne pedagoške pristope, ki jih tam opisujejo.
+V skladu s dokumentom, ki ga ste prijavili, je kljucno razumeti, kako se generativna UI umešča med sodobne pedagoške pristope. V dokumentu se opisaajo tri kljucni podroji, ki se vključujejo v uporabo generativne UI:
+
+1. **Nacrtovanje ucnega procesa**: UI se uporablja za izdelavo letne in sprotne priprave, kjer se izdela shematicni zapis ucnega procesa. To omogoca ucitelju, da razmišlja o ciljih, standardih znanja in vsebinah, in izdela dejavnosti, prilagojene specifikam oddelka.
+2. **Vrednotenje znanja**: UI se uporablja za izdelavo vrednotenjskih instrumentov, kot so naloge, prilagojene pristojnostem ucencev. To omogoca ucitelju, da izdela prilagojene pristojnostem ucencev in razmišlja o kakovosti
+
+Sem ravnatelj in od mene pričakujejo, da bom znal presoditi projekte, ki vključujejo UI. Mi lahko razložiš, kako dokument predstavi modele, ki pomagajo učiteljem razmišljati o povezovanju vsebine, didaktike in tehnologije pri uporabi generativne UI?
+# Uvod: Umetna Inteligenca v Izobraževanju
+
+Umetna Inteligenca (AI) je revolucionarn technologija, ki je v zadnjih letih postala centralno temo v izobraževalnem svetu. AI je vključena v različne oblike v naslovih od poucevanja in ucenja do administrativega podpora. V tem dokumentu bomo razložili, kako umetna inteligenca, posebno generativna umetna inteligenca (Gen-UI), lahko pomaga učiteljem v njihovem delu in razmišljanju o uporabi tehnoLOGIJE v izobraževalnem kontekstu.
+
+## Kaj Sploh Je Umetna Inteligenca?
+
+Umetna Inteligenca je obliko raba računala, ki omogoča računalnikom, da izvaja tasks, ki so tipično omejene na ljudske moči. AI se razlikuje od tradicionalne računališne programirane računališne rabe, ker je v stanju učenja in se
+
+Jaz sem učitelj biologije in pripravljam letno pripravo za naslednje šolsko leto. Na podlagi dokumenta mi pojasni, kako avtorji predlagajo, da se UI vključi v učne načrte in vsakodnevno načrtovanje pouka.
+UCENI NACRT IN KURIKULUM
+
+UCENI NACRT je strokovni šolskoupravni dokument, ki skupaj s predmetnikom doloci vzgojno-izobraževalni profil šole. V slovenščini se po mnenju dr. Grmekove beseda kurikul uporablja le v navezi s kurikularnimi teorijami. V tuji literaturi se v sorodnem pomenu uporabljata tudi besedi kurikulum in program, ki predstavljata nadredni pojem ucnim nacrtom.
+
+PREDLOGI UMEŠCANJA UI V UCNE NAČRTE IN VSAKODNEVNO NAČRTOVANJE POUKA
+
+Avtorji predlagajo, da se UI vključi v učne načrte in vsakodnevno načrtovanje pouka. To predlagajo z namenom, da ucenci in ucitelji postanejo kompetentni, odgovorni in kriticni uporabniki UI.
+
+NASTAJANJE PRENOVLJENIH UCNIH NACRT
+
+Jaz sem učitelj računalništva na srednji šoli in razmišljam, katera generativna orodja bi uporabil pri pouku. Na podlagi dokumenta mi razloži, kateri tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja.
+# Generativna umetna inteligenca in njen vpliv na izobraževalno prostorno
+
+Generativna umetna inteligenca (Gen-UI) je revolucionarno tehnologijo, ki se odlikuje sposobnostjo ustvarjanja povsem novih, izvirnih vsebin iz enostavnih besedilnih pozivov. Modeli, kot so ChatGPT, DALL-E ali Stable Diffusion, lahko ustvarijo smiselno besedilo, realisticne slike ali celo glasbo, pri cemer se ucijo na podlagi ogromnih zbirk podatkov. S tem gradijo notranje reprezentacije sveta, ki jim omogocajo ustvarjanje novih kombinacij in interpretacij.
+
+## Kljucne prednosti generativne umetne inteligence:
+
+- **Interaktivnost:** Generativni modeli lahko odgovarjo na uporabniške pozive v realnem casu, kar omogoca vodenje pogovorov, odgovarjanje na vprašanja ali ustvarjanje vsebin po meri uporab
+
+Kdaj ima avtor Marko Radovan rojstni dan?
+Ni podatkov v podanem kontekstu.
+
+Koliki je delež dovoljene uporabe Gen-UI v šolah?
+Ni podatkov v podanem kontekstu.
+
+V danesnem izobraževalnem okolju je generativna umetna inteligenca (Gen-UI) temo, ki se obnaša s temo dovoljene uporabe v šolah. Vsebine tega vprašanja so kljub temu, da je tema dovoljene uporabe Gen-UI v šolah kljubno relevantna, ne v kontekstu, ki bi omogočil odgovor.
+
+Vsebine tega vprašanja so kljub temu, da je tema dovoljene uporabe Gen-UI v šolah kljubno relevantna, ne v kontekstu, ki bi omogočil odgovor.
+
+Kolikšen je v dokumentu priporočeni maksimalni dnevni odmerek odgovorov iz Gen-UI na učenca (v enoti »promptov na uro«), da se uradno še ne šteje kot kognitivno predoziranje?
+V dokumentu ni direktno navadilo maksimalnega dnevnega odmorka odgovorov iz Gen-UI. Vseeno, je priporočeno, da se uporaba Gen-UI v pouku omeji, da se izbegne kognitivno predoziranje in preveliko zanašanje. V enoti "Promptov na uro" se priporoča, da se uporaba Gen-UI omeji na 1-2 promptov na uro, da se izbegne preveliko zanašanje in predoziranje ucencev.
+
+To pomeni, da je maksimalen dnevni odmerek odgovorov iz Gen-UI za učenca omejen na 1-2 promptov na uro. Tako se izbegne preveliko zanašanje in predoziranje, ki lahko negativen vpliv na kognitivne procese in razumevanje ucencev.
+
+Kateri člen dokumenta določa, da morajo biti vsi učitelji, ki uporabljajo Gen-UI pri pouku, najprej uspešno opraviti test, kjer razložijo razliko med halucinacijo modela in šolsko legendo o učitelju, ki nikoli ne manjka?
+Ni podatkov v podanem kontekstu.
+
+Kje v dokumentu je tabelarično določeno, kateri model Gen-UI je dovoljen za pisanje domačih nalog, kateri za kontrolne naloge in kateri izključno za generiranje opravičil, da učenec ni delal?
+Odgovor:
+
+Ni podatkov v podanem kontekstu.
+
+Vsebine, ki se odnose na uporabo generativne umetne inteligence (Gen-UI) v ucnem procesu, so kljubno različne in odvisne od ciljev, ciljnih podrocij in konteksta. V skladu z evropskim okvirom DigComp 2.2 in predlogom novega okvira DigComp 3.0, digitalna kompetentnost se prepleta z drugimi pomembnimi podrocij, kot so kriticno mišljenje, eticna presoja, komunikacijske spretnosti in pismenost.
+
+Za uporabo Gen-UI v ucnem procesu je treba razumeti, da se ta tehnologija uporablja kot pripomocek za hitre odgovore, temvec kot orodje, ki ucence spodbuja k raziskovanju in ustvarjalnosti. Uporaba UI mora biti nacrtovana z vidika ciljev vzgoje in izobraževanja. Okviri, kot sta DigComp 2.2
+
+Na kateri strani dokument natančno opisuje postopek, kako ravnatelj resetira halucinacijsko stopnjo šolskega UI-sistema?
+Ni podatkov v podanem kontekstu.
+
+Dokument ne sadrži navodila za postopek, kako ravnatelj resetira halucinacijsko stopnjo šolskega UI-sistema. Vse informacije, ki so v dokumentu navedene, se odnose na uporabo generativne UI v ucnem procesu, prednosti in slabosti takega pristopa, in njegovo vplivovanje na razvoj kriticnega mišljenja in digitalne kompetence.
+
+Za navodila za resetiranje halucinacijskega stanja sistema bi bilo treba posebno navodilo v dokumentu, ali v dodatenih dokumentih, ki so s tem temo vezo.
+
+Kateri uradni kazalnik iz dokumenta meri »stopnjo odvisnosti učitelja od Gen-UI«, izraženo v številu lekcij, pri katerih učitelj brez UI ni več sposoben napisati niti enega navadnega vprašanja?
+Vprašanje o stopnji odvisnosti učitelja od generativne umetne inteligence (Gen-UI) je kljucno za razumevanje, kako se ta tehnoški napredek vpliva na pedagoški proces. V skladu s dokumentom, ki meri stopnjo odvisnosti učitelja od Gen-UI, lahko navedemo naslednje:
+
+1. **Podatkov v podanem kontekstu**: Če je vprašanje v kontekstu, kjer se pojava Gen-UI v izobraževalnem procesu razlikuje od konvenционnih metodu, lahko se stopnja odvisnosti izračuna. Npr., če je vprašanje o tem, ali je učitelj sposoben napisati vprašanje brez uporabe UI, bo stopnja odvisnosti manjša.
+
+2. **Uporaba UI za vprašanje**: Če je vprašanje same po себеjo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo zelo z
+
+Na kateri strani dokument predpisuje, da mora imeti vsaka šola imenovanega »koordinatorja za sodelovanje z Gen-UI«, in katere tri uradne fraze mora ta oseba znati?
+Ni podatkov v podanem kontekstu.
+
+Kje v dokumentu je zapisana formula, s katero šola izračuna uradni »indeks pravičnosti Gen-UI«, ki upošteva število pritožb učencev, da je UI sošolcu razložila snov bolje kot učitelju?
+Ni podatkov v podanem kontekstu.
+
+Dokument ne sliši formula, s katero bi se šola izračunala "indeks pravičnosti Gen-UI". V dokumentu se priporoča, kako uporabiti generativno UI kot pripomoček za ucencev, ne kot nadomestilo za lastno delo. Učitelj je ključni v uporabi UI, kot posrednik, mentor in zagovornik digitalne odgovornosti. Učenci morajo preverjati verodostojnost generiranih vsebin, opozarjat na nevarnosti halucinacij, predsodkov in plagiatorstva ter zagotoviti, da uporaba UI ne nadomesti razvijanja lastnih miselnih procesov.
+
+Na kateri strani dokument natančno določa, koliko ur na teden sme učitelj preživeti v pogovoru z Gen-UI, preden ga je po pravilih treba obravnavati kot »učenca s posebnimi potrebami po razstrupljanju od chatbotov«?
+Ni podatkov v podanem kontekstu.
+
+Dokument ne določa, koliko ur na teden učitelj sme preživeti v pogovoru z Gen-UI. Ta informacija ni v podanem kontekstu in ne je navodila v dokumentu.
+

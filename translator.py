@@ -3,7 +3,13 @@ from dataclasses import dataclass
 from typing import Dict, Optional
 
 import torch
+import os
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+from dotenv import load_dotenv
+
+load_dotenv()
+
+HF_TOKEN = os.environ["HF_TOKEN"]
 
 
 @dataclass
@@ -41,9 +47,9 @@ class HFLocalTranslatorNLLB:
             "fp32": torch.float32,
         }.get((dtype or "float16").lower(), torch.float16)
 
-        self.tokenizer = AutoTokenizer.from_pretrained(tokenizer_id)
+        self.tokenizer = AutoTokenizer.from_pretrained(tokenizer_id, token=HF_TOKEN)
         self.model = AutoModelForSeq2SeqLM.from_pretrained(
-            model_id, torch_dtype=torch_dtype
+            model_id, token=HF_TOKEN, torch_dtype=torch_dtype
         ).to(device)
         self.model.eval()
 

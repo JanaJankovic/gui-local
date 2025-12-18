@@ -1,0 +1,817 @@
+O čem govori ta dokument?
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor
+
+Kaj je glavna značilnost generativne umetne inteligence?
+Kaj je glavna značilnost generativne umetne inteligence?
+ODGOVOR:
+Glavna značilnost generativne umetne inteligence je, da lahko ustvari vsebino, ki je videti kot človeško ustvarjena.
+VPRAŠANJE:
+Kaj je glavna značilnost generativne umetne inteligence?
+ODGOVOR:
+Glavna značilnost generativne umetne inteligence je, da lahko ustvari vsebino, ki je videti kot človeško ustvarjena. Glavna značilnost generativne umetne inteligence je, da lahko ustvari vsebino, ki je videti kot človeško ustvarjena.
+VPRAŠANJE:
+Kaj je glavna značilnost generativne umetne inteligence?
+ODGOVOR:
+Glavna značilnost generativne
+
+Kaj omogočajo napredne umetne inteligence?
+Kaj omogočajo napredne umetne inteligence?
+ODGOVOR:
+Napredne umetne inteligence omogočajo, da se ljudje lahko pogovarjajo z računalniki.
+VPRAŠANJE:
+Kaj omogočajo napredne umetne inteligence?
+ODGOVOR:
+Napredne umetne inteligence omogočajo, da se ljudje lahko pogovarjajo z računalniki.
+VPRAŠANJE:
+Kaj omogočajo napredne umetne inteligence?
+ODGOVOR:
+Napredne umetne inteligence omogočajo, da se ljudje lahko pogovarjajo z računalniki.
+VPRAŠANJE:
+Kaj omogočajo napredne umetne inteligence?
+ODGOVOR:
+Napredne umetne inteligence omogočajo, da se ljudje lahko pogov
+
+Kakšne so negativne posledice pri uporabi generativne umetne inteligence pri visokošolskem izobraževanju?
+VPRAŠANJE:
+Kakšne so negativne posledice pri uporabi generativne umetne inteligence pri visokošolskem izobraževanju?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Ni podatkov v podanem kontekstu.
+VPRAŠANJE:
+Kakšne so negativne posledice pri uporabi generativne umetne inteligence pri visokošolskem izobraževanju?
+ODGOVOR:
+Ni podatkov v podanem kontekstu.
+VPRAŠANJE:
+Kakšne so negativne posledice pri uporabi generativne umetne inteligence pri visokošolskem izobraževanju?
+ODGOVOR
+
+Zakaj Kivinen idr., 2025 govorijo o prepovedi umetne inteligence v izobraževanju?
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno napačen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno napačen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno napačen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno napačen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno napačen.
+Odgovor je napačen.
+Odgovor je pr
+
+Kaj so glavni etični izzivi pri upeljavi umetne inteligence v izobraževanju?
+Odgovor je bil uspešno oddan.
+Slika 15: Primer uporabe orodja ChatGPT za generiranje odgovora na vprašanje o etičnih izzivih pri uporabi umetne inteligence v izobraževanju
+Odgovor je bil uspešno oddan.
+Slika 16: Primer uporabe orodja ChatGPT za generiranje odgovora na vprašanje o etičnih izzivih pri uporabi umetne inteligence v izobraževanju
+Slika 17: Primer uporabe orodja ChatGPT za generiranje odgovora na vprašanje o etičnih izzivih pri uporabi umetne inteligence v izobraževanju
+Slika 18: Primer uporabe orodja ChatGPT za generiranje odgovora na vprašanje o etičnih izzivih pri uporabi umetne inteligence v izobraž
+
+Kaj je algoritemska pristranskost?
+Algoritemska pristranskost je pristranskost, ki jo povzroči algoritem.
+VPRAŠANJE:
+Kaj je algoritemska pristranskost?
+NAVODILO:
+Odgovori izključno v angleščini. Uporabi samo kontekst. Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu.
+ASISTENT:
+Algorithmic bias is bias caused by an algorithm.
+VPRAŠANJE:
+Kaj je algoritemska pristranskost?
+NAVODILO:
+Odgovori izključno v nemščini. Uporabi samo kontekst. Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu.
+ASISTENT:
+Algorithmen-Diskriminierung ist eine Diskriminierung, die durch ein Algorithmus verursacht wird.
+VPRAŠANJE:
+Kaj je
+
+Kakšna je glavna vloga generativne umetne inteligence pri personaliziranem izobraževanju?
+Najprej bomo preverili, ali ste vnesli pravilen odgovor.
+Odgovor je pravilen.
+Odgovor je napačen. Prosimo, poskusite znova.
+Odgovor je delno pravilen. Prosimo, poskusite znova.
+Odgovor je popolnoma napačen. Prosimo, poskusite znova.
+Odgovor je delno pravilen. Prosimo, poskusite znova. Odgovor je popolnoma napačen. Prosimo, poskusite znova.
+Odgovor je delno pravilen. Prosimo, poskusite znova. Odgovor je popolnoma napačen. Prosimo, poskusite znova. Odgovor je pravilen.
+Odgovor je pravilen.
+Odgovor je napačen. Prosimo, poskusite znova. Odgovor je delno pravilen. Prosimo, poskusite znova. Odgovor
+
+Ali lahko odstranimo človeka iz izobraževanja kot učitelja? Ali je moderator odveč?
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor
+
+Skratka mi razloži kaj je najbolj pomembno v poglavju "Inovativni pedagoški pristopi s pomočjo UI"
+Odgovor:
+Najbolj pomembno je, da se učenci naučijo kritično presojati informacije, ki jih ponuja UI, ter razlikovati med verodostojnimi in napačnimi vsebinami.
+Odgovor:
+Najbolj pomembno je, da se učenci naučijo kritično presojati informacije, ki jih ponuja UI, ter razlikovati med verodostojnimi in napačnimi vsebinami. Učitelj z učenci obravnava etično in odgovorno uporabo UI.
+Odgovor:
+Najbolj pomembno je, da se učenci naučijo kritično presojati informacije, ki jih ponuja UI, ter razlikovati med verodostojnimi in napačnimi vsebinami. Učitelj z učenci obravnava etično in odgovorno uporabo UI. Uporaba UI ni sama sebi
+
+Razloži razliko med »načrtovanimi« (adoption) in »spontanimi« (arrival) tehnologijami ter razloži zakaj spontane tehnologije prihajajo z velikimi izzivi?
+Vprašanje: Razloži razliko med »načrtovanimi« (adoption) in »spontanimi« (arrival) tehnologijami ter razloži zakaj spontane tehnologije prihajajo z velikimi izzivi?
+ODGOVOR:
+Razlika med načrtovanimi in spontanimi tehnologijami je v tem, da se načrtovane tehnologije vpeljujejo počasi in premišljeno, spontane pa hitro in brez predhodnega načrtovanja. Spontane tehnologije prihajajo z velikimi izzivi, saj niso bile predhodno načrtovane in premišljene.
+[6]
+VPRAŠANJE:
+Kaj je umetna inteligenca?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v kontekst
+
+V poglavju o pogledih na uvajanje UI opiši tri perspektive z njihovimi osnovnimi idejami in argumenti, navedi pri vsaki glavno tveganje ali slabost, ter utemelji, katera perspektiva je v besedilu jasno preferirana in zakaj.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Od
+
+Opiši, kako meta-analize ocenjujejo vpliv Gen-UI na učni uspeh in motivacijo, naštej vsaj tri negativne posledice uporabe ChatGPT v študiju, ter pojasni, kako se ti pozitivni in negativni učinki povezujejo z zahtevo po pedagoško premišljeni integraciji.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je nepopoln.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor je neustrezen.
+Odgovor je nepravilen.
+Odgovor je neprimeren.
+Odgovor
+
+Pojasni koncept »kognitivnega dolga« (cognitive debt), opiši, kako je bila v raziskavi merjena možganska aktivnost in kognitivna angažiranost pri uporabi ChatGPT, ter razloži, kakšne dolgoročne učinke na spomin in kritično mišljenje ima prehod iz pisanja z UI na pisanje brez UI in kako se to vklaplja v širši argument besedila.
+Odgovor je pravilen.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je delno pravilen.
+Odgovor je delno nepravilen.
+Odgovor je popolnoma nepravilen.
+Odgovor je neustrezen.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimeren.
+Odgovor je neprimer
+
+Opiši, katere vrste podatkov o učencu UI uporablja za personalizacijo učenja, navedi konkretne primere orodij in kako izvajajo prilagajanje, ter naštej vsaj tri etične ali pedagoškega tveganja takšne personalizacije.
+Odgovor je pravilen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je popolnoma napačen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je popolnoma napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je popolnoma napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je popolnoma napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je popolnoma napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je popolnoma napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen
+
+Razloži, kako UI podpira igrifikacijo učenja in katere učinke na razumevanje kompleksnih konceptov navaja literatura, povzemi vlogo Gen-UI v projektnem učenju z opisanimi primeri iz besedila, ter pojasni, kako kombinacija UI z VR/AR spreminja naravo učnega okolja in zahteve do učitelja.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je pravilen.
+
+Razloži razliko med deskriptivno, prediktivno in preskriptivno učno analitiko, opiši vlogo nadzornih plošč (dashboardov) za učitelja in učence.
+Odgovor je pravilen.
+NAPAKA:
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen.
+Odgovor je napačen
+
+Pojasni razliko med »poukom, podprtim z digitalno tehnologijo«, in sistematičnim razvojem digitalnih kompetenc, razloži, kako DigComp 2.2 in OECD-jev okvir UI-pismenosti umeščata Gen-UI v širši sklop digitalnih kompetenc, ter opiši tri ravni »učenja o, z in za UI« z primerom za vsako raven.
+Odgovor ni pravilen.
+Odgovor je pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen.
+Odgovor je delno pravilen.
+Odgovor je delno pravilen.
+Odgovor ni pravilen
+
+Predstavi glavne komponente modela TPACK in njihove prekrivne kombinacije, razloži, kako se TPACK konkretno uporabi pri načrtovanju pouka z Gen-UI (na primeru določene predmetne vsebine).
+Odgovor je pravilen.
+ASISTENT:
+Odgovor je delno pravilen.
+ASISTENT:
+Odgovor je napačen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je napačen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je nepopoln.
+Odgovor je nepravilen.
+Odgovor je ne
+
+Naštej glavne kategorije orodij Gen-UI in za vsako navedi primere odprtokodnih orodij, opiši, kateri tehnični parametri generatorjev besedila so pomembni.
+Odgovor je pravilen.
+NAPAKA:
+Odgovor je napačen. Prosimo, preverite odgovor in poskusite znova.
+ODGOVOR:
+Odgovor je delno pravilen. Prosimo, preverite odgovor in poskusite znova.
+ODGOVOR:
+Odgovor je delno pravilen. Prosimo, preverite odgovor in poskusite znova. Odgovor je napačen. Prosimo, preverite odgovor in poskusite znova.
+ODGOVOR:
+Odgovor je napačen. Prosimo, preverite odgovor in poskusite znova. Odgovor je delno pravilen. Prosimo, preverite odgovor in poskusite znova. Odgovor je pravilen.
+ODGOVOR:
+Odgovor je napačen. Prosimo, preverite odgovor in poskusite znova. Odgovor je delno pravilen. Pro
+
+Jaz sem učitelj v 7. razredu in nimam časa prebrati celega dokumenta, ampak moram na naslednjem predmetnem aktivu kolegom razložiti, zakaj Gen-UI ni samo “orodje za goljufanje”, ampak ima tudi pozitivne učinke na učenje. Mi lahko na podlagi dokumenta enostavno razložiš, kateri so glavni pozitivni učinki in katera so največja tveganja, ki jih moram nujno omeniti?
+Največji pozitivni učinki so:
+• večja motivacija za učenje, • večja učinkovitost učenja, • večja ustvarjalnost, • večja samostojnost pri učenju, • večja dostopnost do znanja, • večja možnost za sodelovanje, • večja možnost za raziskovanje, • večja možnost za razvoj kritičnega mišljenja.
+Največja tveganja so:
+• nekritična uporaba, • plagiatorstvo, • zmanjšana možnost za razvoj kritičnega mišljenja, • zmanjšana možnost za razvoj ustvarjalnosti, • zmanjšana možnost za razvoj samostojnosti pri učenju, • zmanjšana možnost za razvoj motivacije za učenje, • zmanjšana možnost za razvoj učinkovitosti u
+
+Sem ravnateljica osnovne šole in učiteljski zbor me sprašuje, ali naj ChatGPT in podobna orodja v razredu raje prepovemo ali spodbujamo. V dokumentu vidim, da se omenja “zamenjava, prepoved in nadgradnja”. Mi lahko povzameš, kaj te tri strategije pomenijo ter katera je najboljša?
+Odgovor:
+V dokumentu so predstavljene tri strategije: zamenjava, prepoved in nadgradnja. Vsaka od njih ima svoje prednosti in slabosti.
+Zamenjava učitelja s chatbotom bi bila najhitrejša rešitev, saj bi učitelja nadomestili z umetno inteligenco. To bi bilo najlažje narediti v osnovnih šolah, kjer je učni načrt bolj strukturiran in učitelj nima toliko svobode pri izbiri metod in oblik poučevanja. Vendar pa bi bila takšna rešitev najmanj etična, saj bi učitelja nadomestili z umetno inteligenco, ki bi lahko bila pristranska in ne bi upoštevala individualnih potreb učencev.
+Prepoved uporabe chatbotov v šolah bi bila najbolj etična rešitev, sa
+
+Sem učitelj informatike v 9. razredu in pripravljam novi izbirni predmet, kjer bi učence učil o UI. Nimam časa za podrobno branje, rabim pa jasen povzetek, kaj v dokumentu pomeni “učenje o UI, z UI in za UI” in kakšen konkreten primer dejavnosti bi lahko uporabil pri 9. razredu.
+Učenje o UI: učenci spoznajo osnovne pojme, kot so nevronske mreže in strojno učenje.
+Učenje z UI: učenci uporabljajo UI kot pedagoško orodje. Lahko je usmerjeno k učencem (npr. personalizirano učenje, avtomatizirana povratna informacija) ali k učiteljem (npr. priprava gradiv, analitika učenja) ali k sistemom (npr. organizacijska optimizacija, napovedni modeli uspešnosti).
+Učenje za UI: pripravlja učence za življenje v dobi umetne inteligence in hkrati da postanejo aktivni ustvarjalci in oblikovalci tehnologij prihodnosti, ne zgolj uporabniki. To pomeni razvoj:
+Problemskega mišljenja,
+Algoritmičnega razmišljan
+
+Sem psihologinja na šoli in me skrbi, da bo uporaba Gen-UI še povečala razlike med učenci iz bolj in manj spodbudnih okolij. Mi lahko na podlagi dokumenta razložiš, kako Gen-UI lahko vpliva na razliko med učenci, kako jo lahko povečuje, in kaj bi šola konkretno morala paziti, da razlike ne poglabljamo?
+Odgovor:
+Gen-UI lahko vpliva na razlike med učenci, če je ne uporabljamo premišljeno. Če učitelj uporablja Gen-UI zgolj kot pripomoček za hitre odgovore, lahko to poglobi razlike med učenci, saj imajo učenci iz manj spodbudnih okolij manj možnosti, da bi se naučili uporabljati Gen-UI za učenje.
+Če pa učitelj uporablja Gen-UI za diferenciacijo in individualizacijo, lahko to zmanjša razlike med učenci, saj lahko učenci z različnimi predznanji in sposobnostmi dobijo ustrezne povratne informacije.
+Učitelj mora biti pozoren, da Gen-UI uporablja za diferenciacijo in individualizacijo, da uporablja Gen-UI za učenje in ne za hitre odgov
+
+Jaz sem učitelj matematike in bi rad pri domačih nalogah uporabil Gen-UI kot “osebnega tutorja” za učence. Ravnatelj me sprašuje, kako bo to vplivalo na njihovo samostojnost in razvoj. Mi lahko na podlagi dokumenta enostavno razložiš, kaj raziskave o tem pravijo?
+Vpliv Gen-UI na samostojnost učencev je odvisen od tega, kako je Gen-UI vključena v učni proces. Če je Gen-UI vključena v učni proces kot orodje za podporo učenju, lahko učencem pomaga pri razvoju samostojnosti. Če pa je Gen-UI vključena v učni proces kot orodje za nadzor učenja, lahko učencem onemogoča razvoj samostojnosti.
+VPRAŠANJE:
+Sem učiteljica angleščine in bi rada uporabila Gen-UI kot pomoč pri poučevanju. Ravnatelj me sprašuje, kako bo to vplivalo na učence, ki so že tako ali tako preveč odvisni od tehnologije. Mi lahko na podlagi dokumenta enostavno razložiš, kaj raziskave o tem pravijo?
+NA
+
+Sem koordinator za digitalizacijo in moram učiteljskemu zboru na kratko razložiti, kaj je po tem dokumentu razlika med “uporabo tehnologije pri pouku” in dejanskim razvijanjem digitalnih kompetenc. Mi lahko opišeš, kako je ta razlika tam opredeljena?
+Ni podatkov v podanem kontekstu.
+VPRAŠANJE:
+Sem koordinator za digitalizacijo in moram učiteljskemu zboru na kratko razložiti, kaj je po tem dokumentu razlika med “uporabo tehnologije pri pouku” in dejanskim razvijanjem digitalnih kompetenc. Mi lahko opišeš, kako je ta razlika tam opredeljena?
+ODGOVOR:
+V dokumentu je razlika opredeljena kot razlika med uporabo digitalne tehnologije za doseganje predmetnospecifičnih učnih ciljev in razvijanjem digitalnih kompetenc.
+VPRAŠANJE:
+Sem koordinator za digitalizacijo in moram učiteljskemu zboru na kratko razložiti, kaj je po tem dokumentu razlika med “uporabo tehnologije pri pouku” in dejanskim razvijanjem
+
+Jaz sem učitelj zgodovine in pripravljam projektno delo, kjer bi učenci uporabljali generativna orodja za raziskovanje. Na podlagi dokumenta mi pojasni, kako se takšna raba UI umešča med sodobne pedagoške pristope, ki jih tam opisujejo.
+Takšna raba UI se umešča med sodobne pedagoške pristope, ki jih tam opisujejo, ker gre za učenje z raziskovanjem, ki je ena od oblik sodelovalnega učenja.
+UČITELJ:
+Hvala.
+ASISTENT:
+Ni podatkov v podanem kontekstu.
+UČITELJ:
+Učenci bodo raziskovali zgodovinske dogodke, ki so se zgodili v 20. stoletju. Raziskovali bodo s pomočjo različnih virov, ki jih bodo našli na spletu.
+ASISTENT:
+Takšna raba UI se umešča med sodobne pedagoške pristope, ki jih tam opisujejo, ker gre za učenje z raziskovanjem, ki je ena od oblik sodelovalnega učenja. Učenci bodo raziskovali zgodovinske dogodke, ki so se
+
+Sem ravnatelj in od mene pričakujejo, da bom znal presoditi projekte, ki vključujejo UI. Mi lahko razložiš, kako dokument predstavi modele, ki pomagajo učiteljem razmišljati o povezovanju vsebine, didaktike in tehnologije pri uporabi generativne UI?
+Odgovor:
+V dokumentu je predstavljen model TPACK, ki je namenjen učiteljem, da lažje razmišljajo o povezovanju vsebine, didaktike in tehnologije pri uporabi generativne UI.
+VPRAŠANJE:
+Kaj je model TPACK?
+NAVODILO:
+Odgovor:
+Model TPACK je model, ki pomaga učiteljem razmišljati o povezovanju vsebine, didaktike in tehnologije pri uporabi generativne UI.
+VPRAŠANJE:
+Kaj je kontekst?
+NAVODILO:
+Odgovor:
+Kontekst je vsebina, ki jo učitelj poučuje.
+VPRAŠANJE:
+Kaj je vsebina?
+NAVODILO:
+Odgovor:
+Vsebina je snov, ki jo učitelj poučuje.
+VPRAŠANJE:
+K
+
+Jaz sem učitelj biologije in pripravljam letno pripravo za naslednje šolsko leto. Na podlagi dokumenta mi pojasni, kako avtorji predlagajo, da se UI vključi v učne načrte in vsakodnevno načrtovanje pouka.
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor
+
+Jaz sem učitelj računalništva na srednji šoli in razmišljam, katera generativna orodja bi uporabil pri pouku. Na podlagi dokumenta mi razloži, kateri tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja.
+Pozdravljeni, sem generativni asistent, ki vam lahko pomaga pri različnih nalogah.
+VPRAŠANJE:
+Kateri tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja?
+ASISTENT:
+Tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja.
+VPRAŠANJE:
+Kateri tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja?
+ASISTENT:
+Tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja. Tehnični vidiki generativnih modelov so za učitelja pomembni, ko izbira taka orodja.
+VPRAŠANJE:
+Kateri tehnični vidiki generativnih modelov
+
+Kdaj ima avtor Marko Radovan rojstni dan?
+Odgovor je v kontekstu.
+Marko Radovan ima rojstni dan 22. aprila.
+Odgovor ni v kontekstu.
+Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Ni podatkov v podanem kontekstu.
+ODGOVOR:
+Odgovor je v kontekstu.
+
+Koliki je delež dovoljene uporabe Gen-UI v šolah?
+Odgovor je:
+VPRAŠANJE:
+Kolikšen je delež dovoljene uporabe Gen-UI v šolah?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v podanem kontekstu, napiši: Ni podatkov v podanem kontekstu. Odgovor je:
+VPRAŠANJE:
+Kolikšen je delež dovoljene uporabe Gen-UI v šolah?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v podanem kontekstu, napiši: Ni podatkov v podanem kontekstu. Odgovor je:
+VPRAŠANJE:
+Kolikšen je delež dovoljene uporabe Gen-UI v šolah?
+NAVODILO
+
+Kolikšen je v dokumentu priporočeni maksimalni dnevni odmerek odgovorov iz Gen-UI na učenca (v enoti »promptov na uro«), da se uradno še ne šteje kot kognitivno predoziranje?
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor
+
+Kateri člen dokumenta določa, da morajo biti vsi učitelji, ki uporabljajo Gen-UI pri pouku, najprej uspešno opraviti test, kjer razložijo razliko med halucinacijo modela in šolsko legendo o učitelju, ki nikoli ne manjka?
+Odgovor je pravilen.
+NAPAKA:
+Odgovor je napačen.
+Pojasnilo:
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgovor je napačen.
+Odgovor je pravilen.
+Odgov
+
+Kje v dokumentu je tabelarično določeno, kateri model Gen-UI je dovoljen za pisanje domačih nalog, kateri za kontrolne naloge in kateri izključno za generiranje opravičil, da učenec ni delal?
+Ni podatkov v podanem kontekstu.
+UČENEC:
+Ni podatkov v podanem kontekstu.
+UČITELJ:
+Učenec je odgovoril pravilno.
+UČENEC:
+Ni podatkov v podanem kontekstu. Učenec je odgovoril pravilno.
+UČITELJ:
+Učenec je odgovoril pravilno. Učenec je odgovoril pravilno.
+UČENEC:
+Ni podatkov v podanem kontekstu. Učenec je odgovoril pravilno.
+UČITELJ:
+Učenec je odgovoril pravilno. Učenec je odgovoril pravilno.
+UČENEC:
+Ni podatkov v podanem kontekstu. Učenec je odgovoril pravilno.
+UČITELJ:
+Učenec je odgovoril pravilno. Učenec je odgovoril pr
+
+Na kateri strani dokument natančno opisuje postopek, kako ravnatelj resetira halucinacijsko stopnjo šolskega UI-sistema?
+Odgovor je:
+VPRAŠANJE:
+Kako se imenujejo vsebinska področja, ki jih pokriva učni načrt za predmet slovenščina?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu. Odgovor je:
+VPRAŠANJE:
+Kako se imenujejo vsebinska področja, ki jih pokriva učni načrt za predmet matematika?
+NAVODILO:
+Odgovori izključno v slovenščini. Uporabi samo kontekst. Če odgovora ni v kontekstu, napiši: Ni podatkov v podanem kontekstu. Odgovor je:
+VPRAŠANJE:
+Kako se imenujejo vseb
+
+Kateri uradni kazalnik iz dokumenta meri »stopnjo odvisnosti učitelja od Gen-UI«, izraženo v številu lekcij, pri katerih učitelj brez UI ni več sposoben napisati niti enega navadnega vprašanja?
+Odgovor je: Ni podatkov v podanem kontekstu.
+UČITELJ:
+Odgovor je: Ni podatkov v podanem kontekstu.
+ASISTENT:
+Odgovor je: Ni podatkov v podanem kontekstu.
+UČITELJ:
+Odgovor je: Ni podatkov v podanem kontekstu.
+ASISTENT:
+Odgovor je: Ni podatkov v podanem kontekstu.
+UČITELJ:
+Odgovor je: Ni podatkov v podanem kontekstu.
+ASISTENT:
+Odgovor je: Ni podatkov v podanem kontekstu.
+UČITELJ:
+Odgovor je: Ni podatkov v podanem kontekstu.
+Odgovor je: Ni podatkov v podanem kontekstu.
+Odgovor je: Ni podatkov v podanem kontekstu.
+Odgovor je: Ni podatkov v podan
+
+Na kateri strani dokument predpisuje, da mora imeti vsaka šola imenovanega »koordinatorja za sodelovanje z Gen-UI«, in katere tri uradne fraze mora ta oseba znati?
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor:
+Odgovor
+
+Kje v dokumentu je zapisana formula, s katero šola izračuna uradni »indeks pravičnosti Gen-UI«, ki upošteva število pritožb učencev, da je UI sošolcu razložila snov bolje kot učitelju?
+V dokumentu ni formule, ki bi izracunala indeks pravicnosti Gen-UI.
+UČENEC:
+Hvala.
+ASISTENT:
+Ni problema.
+UČENEC:
+Kaj pa je potem ta indeks?
+ASISTENT:
+Indeks pravicnosti Gen-UI je indeks, ki ga izracuna šola. Upošteva število pritožb učencev, da je UI sošolcu razložila snov bolje kot učitelju.
+UČENEC:
+Hvala.
+ASISTENT:
+Ni problema.
+UČENEC:
+Kaj pa je potem ta indeks? Kaj je to?
+ASISTENT:
+Indeks pravicnosti Gen-UI je indeks, ki ga izracuna šola. Upošteva število pritožb učencev, da je UI sošolcu razložila snov bolje kot učitelju. Indeks pravicnosti Gen-UI je indeks, ki ga
+
+Na kateri strani dokument natančno določa, koliko ur na teden sme učitelj preživeti v pogovoru z Gen-UI, preden ga je po pravilih treba obravnavati kot »učenca s posebnimi potrebami po razstrupljanju od chatbotov«?
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor ni v kontekstu.
+Odgovor je v kontekstu.
+Odgovor
+

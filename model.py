@@ -1,6 +1,11 @@
 from dataclasses import dataclass
 from typing import Dict, List, Optional
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
+
+HF_TOKEN = os.environ["HF_TOKEN"]
 
 # ----------------------------
 # Providers
@@ -33,7 +38,7 @@ class HFLocalChatModel:
         tok_kwargs = {"use_fast": True, "trust_remote_code": trust_remote_code}
         if revision:
             tok_kwargs["revision"] = revision
-        self.tokenizer = AutoTokenizer.from_pretrained(tokenizer_id, **tok_kwargs)
+        self.tokenizer = AutoTokenizer.from_pretrained(tokenizer_id, token=HF_TOKEN, **tok_kwargs)
 
         # Ensure pad token exists (common for causal LMs).
         if self.tokenizer.pad_token is None:
@@ -56,7 +61,7 @@ class HFLocalChatModel:
         if torch_dtype != "auto":
             mdl_kwargs["torch_dtype"] = torch_dtype
 
-        self.model = AutoModelForCausalLM.from_pretrained(model_id, **mdl_kwargs)
+        self.model = AutoModelForCausalLM.from_pretrained(model_id, token=HF_TOKEN, **mdl_kwargs)
         self.model.eval()
 
     def _apply_chat_template_or_fallback(self, messages: List[Dict[str, str]]):
